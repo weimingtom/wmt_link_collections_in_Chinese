@@ -254,4 +254,5 @@ if (nes_btn[0] && total != 0) begin -> if (total != 0) begin
 * (not found, dead) https://www.aw-ol.com/downloads?cat=18
 * https://docs.aw-ol.com/docs/old-docs/v853/gui/lvgl_nes
 * https://github.com/DavidKnight247/OpenBOR-for-the-GCW0
+* https://github.com/UF-Evan/DIJI-NES  
 
